@@ -1,0 +1,6 @@
+[[redirects]]
+  # 将本地的 /google-api/ 前缀转发到谷歌搜索 API
+  from = "/google-api/*"
+  to = "https://customsearch.googleapis.com/:splat"
+  status = 200
+  force = true
